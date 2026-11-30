@@ -15,22 +15,32 @@ include 'includes/header.php';
 
         <div class="row g-4 mt-5">
 
-            <!-- Project 1 -->
+            <!-- PROJECT 1: SALESEDGE -->
             <div class="col-md-6 col-lg-6">
                 <div class="project-card">
 
-                    <div class="project-image project-blue">
-                        <i class="bi bi-phone"></i>
-                    </div>
+                    <a href="assets/images/projects/salesedge.jpg.jpeg"
+                       class="project-image"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Open SalesEdge Application image in a new tab">
+                        <img src="assets/images/projects/salesedge.jpg.jpeg"
+                             alt="SalesEdge Application"
+                             class="project-screenshot"
+                             loading="lazy">
+                    </a>
 
                     <div class="project-info">
-                        <span class="project-category">ANDROID DEVELOPMENT</span>
+                        <span class="project-category">
+                            ANDROID DEVELOPMENT
+                        </span>
+
                         <h4>SalesEdge Application</h4>
 
                         <p>
-                            An Android application project focused on
-                            business operations and departmental
-                            management, with user authentication.
+                            An Android application focused on business
+                            operations and departmental management,
+                            including user authentication.
                         </p>
 
                         <div class="project-tech">
@@ -39,30 +49,41 @@ include 'includes/header.php';
                             <span>Firebase</span>
                         </div>
 
-                        <a href="#" class="project-link">
-                            View Project <i class="bi bi-arrow-up-right"></i>
-                        </a>
+                        <span class="project-link">
+                            Project Details Coming Soon
+                        </span>
                     </div>
 
                 </div>
             </div>
 
-            <!-- Project 2 -->
+
+            <!-- PROJECT 2: MYRAE GRAPHICS -->
             <div class="col-md-6 col-lg-6">
                 <div class="project-card">
 
-                    <div class="project-image project-purple">
-                        <i class="bi bi-palette"></i>
-                    </div>
+                    <a href="assets/images/projects/myrae-graphics.jpg.jpeg"
+                       class="project-image"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Open Myrae Graphics image in a new tab">
+                        <img src="assets/images/projects/myrae-graphics.jpg.jpeg"
+                             alt="Myrae Graphics Website"
+                             class="project-screenshot"
+                             loading="lazy">
+                    </a>
 
                     <div class="project-info">
-                        <span class="project-category">WEB DESIGN</span>
+                        <span class="project-category">
+                            WEB DESIGN
+                        </span>
+
                         <h4>Myrae Graphics</h4>
 
                         <p>
                             A creative graphics website designed to
-                            showcase graphic design services,
-                            portfolio work and branding projects.
+                            showcase graphic design services, portfolio
+                            work and branding projects.
                         </p>
 
                         <div class="project-tech">
@@ -72,30 +93,42 @@ include 'includes/header.php';
                             <span>Bootstrap</span>
                         </div>
 
-                        <a href="#" class="project-link">
-                            View Project <i class="bi bi-arrow-up-right"></i>
-                        </a>
+                        <span class="project-link">
+                            Project Details Coming Soon
+                        </span>
                     </div>
 
                 </div>
             </div>
 
-            <!-- Project 3 -->
+
+            <!-- PROJECT 3: AFYA BORA HOSPITAL -->
             <div class="col-md-6 col-lg-6">
                 <div class="project-card">
 
-                    <div class="project-image project-green">
-                        <i class="bi bi-mortarboard"></i>
-                    </div>
+                    <a href="assets/images/projects/afya-bora.png.png"
+                       class="project-image"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Open Afya Bora Hospital System image in a new tab">
+                        <img src="assets/images/projects/afya-bora.png.png"
+                             alt="Afya Bora Hospital Management System"
+                             class="project-screenshot"
+                             loading="lazy">
+                    </a>
 
                     <div class="project-info">
-                        <span class="project-category">WEB DEVELOPMENT</span>
-                        <h4>RTI Student Portal</h4>
+                        <span class="project-category">
+                            HOSPITAL MANAGEMENT SYSTEM
+                        </span>
+
+                        <h4>Afya Bora Hospital System</h4>
 
                         <p>
-                            A student portal project designed to support
-                            student login, access to information and
-                            tracking of student activities.
+                            A hospital management system developed to
+                            support patient registration and the
+                            management of patient information through
+                            a database.
                         </p>
 
                         <div class="project-tech">
@@ -104,50 +137,58 @@ include 'includes/header.php';
                             <span>Bootstrap</span>
                         </div>
 
-                        <a href="#" class="project-link">
-                            View Project <i class="bi bi-arrow-up-right"></i>
-                        </a>
+                        <span class="project-link">
+                            Project Details Coming Soon
+                        </span>
                     </div>
 
                 </div>
             </div>
 
-            <!-- Project 4 -->
+
+            <!-- PROJECT 4: MYRAE THRIFT -->
             <div class="col-md-6 col-lg-6">
                 <div class="project-card">
 
-                    <div class="project-image project-orange">
-                        <i class="bi bi-globe"></i>
-                    </div>
+                    <a href="assets/images/projects/myrae-thrift.jpeg.png"
+                       class="project-image"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Open Myrae Thrift image in a new tab">
+                        <img src="assets/images/projects/myrae-thrift.jpeg.png"
+                             alt="Myrae Thrift Website"
+                             class="project-screenshot"
+                             loading="lazy">
+                    </a>
 
                     <div class="project-info">
-                        <span class="project-category">WEB APPLICATION</span>
-                        <h4>Climate Research Registration</h4>
+                        <span class="project-category">
+                            E-COMMERCE WEB DEVELOPMENT
+                        </span>
+
+                        <h4>Myrae Thrift</h4>
 
                         <p>
-                            A registration system developed to collect
-                            and manage member information using a
-                            database.
+                            A thrift fashion website developed to showcase
+                            clothing collections and provide customers
+                            with an online platform to explore thrift
+                            products.
                         </p>
 
                         <div class="project-tech">
-                            <span>PHP</span>
-                            <span>MySQL</span>
                             <span>HTML</span>
                             <span>CSS</span>
+                            <span>PHP</span>
+                            <span>Bootstrap</span>
                         </div>
 
-                        <a href="#" class="project-link">
-                            View Project <i class="bi bi-arrow-up-right"></i>
+                        <a href="https://github.com/emmaamyrae/myrae-thrift"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+                            View on GitHub
+                            <i class="bi bi-arrow-up-right"></i>
                         </a>
-
-<a href="assets/documents/Emmaculate-CV.pdf"
-   class="btn btn-outline-custom ms-2"
-   download>
-    <i class="bi bi-download me-2"></i>
-    Download My CV
-</a>
-
                     </div>
 
                 </div>
@@ -155,8 +196,11 @@ include 'includes/header.php';
 
         </div>
 
+
+        <!-- MORE PROJECTS -->
         <div class="projects-message text-center mt-5">
             <h4>More Projects Coming Soon</h4>
+
             <p>
                 I am continuously learning, experimenting and building
                 new digital solutions.

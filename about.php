@@ -18,7 +18,7 @@ include 'includes/header.php';
             <div class="col-lg-5 text-center mb-4">
                 <div class="about-image-container">
                     <img src="assets/images/profile.jpeg"
-                         alt="Emmaculate"
+                        alt="Emmaculate smiles while seated on a blue sofa, resting her head on one hand. She wears a black-and-white patterned blouse and black trousers, with a sheer white curtain and yellow drapes behind her. The relaxed pose and warm smile create a cheerful, comfortable mood."
                          class="about-image">
                 </div>
             </div>
