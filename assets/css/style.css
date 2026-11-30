@@ -245,22 +245,6 @@ section {
     gap: 15px;
 }
 
-.hero-image {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.hero-image img {
-    width: 340px;
-    height: 400px;
-    object-fit: cover;
-    border-radius: 18px;
-    border: 3px solid rgba(0, 212, 255, 0.5);
-    box-shadow: 0 15px 50px rgba(0, 212, 255, 0.13);
-}
-
-
 /* =====================================
    SOCIAL MEDIA LINKS
 ===================================== */
@@ -342,13 +326,37 @@ section {
     background: var(--dark-bg);
 }
 
-.about-image img {
+.profile-image-container,
+.about-image-container {
     width: 100%;
-    max-width: 400px;
-    height: 450px;
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 9px;
+    background: linear-gradient(145deg, rgba(0, 212, 255, 0.28), rgba(17, 31, 54, 0.9));
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
+}
+
+.profile-image-container {
+    max-width: 330px;
+}
+
+.profile-image,
+.about-image-container .about-image {
+    display: block;
+    width: 100%;
     object-fit: cover;
-    border-radius: 12px;
-    border: 2px solid var(--border-color);
+    object-position: center 35%;
+    border-radius: 13px;
+}
+
+.profile-image {
+    height: 430px;
+}
+
+.about-image-container .about-image {
+    height: 460px;
 }
 
 .about-content h3 {
@@ -784,9 +792,12 @@ section {
         font-size: 43px;
     }
 
-    .hero-image img {
-        width: 290px;
-        height: 350px;
+    .profile-image-container {
+        max-width: 290px;
+    }
+
+    .profile-image {
+        height: 370px;
     }
 
     .project-image {
@@ -829,26 +840,25 @@ section {
         justify-content: center;
     }
 
-    .hero-image {
+    .profile-image-container {
+        max-width: 280px;
         margin-top: 45px;
     }
 
-    .hero-image img {
-        width: 260px;
-        height: 300px;
+    .profile-image {
+        height: 350px;
     }
 
     .section-heading h2 {
         font-size: 30px;
     }
 
-    .about-image {
-        margin-bottom: 35px;
+    .about-image-container {
+        max-width: 320px;
     }
 
-    .about-image img {
-        height: 350px;
-        margin: auto;
+    .about-image-container .about-image {
+        height: 400px;
     }
 
     .project-image {
@@ -867,6 +877,22 @@ section {
 
 
 @media (max-width: 480px) {
+
+    .about-image-container {
+        max-width: 280px;
+    }
+
+    .about-image-container .about-image {
+        height: 350px;
+    }
+
+    .profile-image-container {
+        max-width: 250px;
+    }
+
+    .profile-image {
+        height: 310px;
+    }
 
     .hero-content h1 {
         font-size: 30px;
